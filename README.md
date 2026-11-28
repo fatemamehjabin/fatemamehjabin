@@ -1,21 +1,37 @@
 <h1 align="center">Dr. Fatema Mehjabin Muntaha</h1>
 <p align="center">
-  <strong>BDS (DU), Intern Doctor at BMCH</strong>
+  <strong>BDS (DU) • Intern Doctor at BMCH</strong>
 </p>
 
 <p align="center">
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://fatemamehjabin.wordpress.com">
+    <img src="https://img.shields.io/badge/Website-fatemamehjabin.wordpress.com-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Website" />
   </a>
-  <a href="https://linkedin.com/in/your-linkedin-id">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/fatemamehjabin">
+    <img src="https://img.shields.io/badge/LinkedIn-fatemamehjabin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.facebook.com/Dr.FatemaMehjabin">
+    <img src="https://img.shields.io/badge/Facebook-Dr.FatemaMehjabin-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://x.com/fatemamehjabin1">
+    <img src="https://img.shields.io/badge/X-fatemamehjabin1-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <br />
+  <a href="https://fatemamehjabin.medium.com">
+    <img src="https://img.shields.io/badge/Medium-fatemamehjabin-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+  </a>
+  <a href="https://github.com/fatemamehjabin">
+    <img src="https://img.shields.io/badge/GitHub-fatemamehjabin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://gravatar.com/fatemamehjabin">
+    <img src="https://img.shields.io/badge/Gravatar-fatemamehjabin-1E8CBE?style=for-the-badge&logo=gravatar&logoColor=white" alt="Gravatar" />
   </a>
 </p>
 
 ---
 
-### 👩‍⚕️ Professional Profile
-Dedicated and compassionate dental professional currently completing a mandatory rotating internship. A graduate of Bangladesh Dental College with a Bachelor of Dental Surgery (BDS), committed to continuous learning and providing excellent patient care. Recently completed specialized training in orthodontic aligner assistance from the World Dental Academy, Hong Kong.
+### 👩‍⚕️ About
+Dental surgeon and intern doctor at **Bangladesh Medical College Hospital (BMCH)**, currently completing a supervised **1-year rotating internship**. Interested in continuous learning, research, professional networking, community building, and patient-centered dental care.
 
 ---
 
@@ -23,7 +39,19 @@ Dedicated and compassionate dental professional currently completing a mandatory
 
 | Role | Organization | Duration | Description |
 | :--- | :--- | :--- | :--- |
-| **Intern Doctor** | Bangladesh Medical College Hospital (BMCH) | Dec 2026 – Nov 2027 | 1-year rotating internship; a mandatory, supervised clinical training program covering all major dental and medical disciplines. |
+| **Intern Doctor** | Bangladesh Medical College Hospital (BMCH) | 1 Dec 2026 – 30 Nov 2027 | 1-year rotating internship; a mandatory, supervised clinical training program. |
+
+**Rotating Internship Duties / Clinical Rotations:**
+- Orthodontics
+- Conservative Dentistry
+- Paediatric Dentistry
+- Periodontology
+- Prosthodontics
+- Casualty
+- Diagnosis
+- General Surgery
+- Medicine
+- Oral & Maxillofacial Surgery
 
 ---
 
@@ -37,7 +65,7 @@ Dedicated and compassionate dental professional currently completing a mandatory
 
 ---
 
-### 📜 Certifications & Participation
+### 📜 Certification & Participation
 
 | Type | Title | Organization | Completion Date |
 | :--- | :--- | :--- | :--- |
@@ -45,17 +73,25 @@ Dedicated and compassionate dental professional currently completing a mandatory
 
 ---
 
-### 🛠️ Core Competencies
-- Clinical Dentistry & Patient Care
-- Orthodontic Aligner Assistance
-- Dental Assisting Protocols
-- Clinical Rotations (Medicine, Surgery, & Dental Specialties)
-- Health & Safety Compliance
+### 🦷 Core Clinical Subjects & Skills
+
+|  |  |  |
+| :--- | :--- | :--- |
+| Orthodontics | Conservative Dentistry | Paediatric Dentistry |
+| Periodontology | Prosthodontics | Oral & Maxillofacial Surgery |
 
 ---
 
-### 📫 Connect
-- **Email:** [your-email@example.com](mailto:your-email@example.com)
-- **LinkedIn:** [linkedin.com/in/your-linkedin-id](https://linkedin.com/in/your-linkedin-id)
+### 🔗 Connect
 
-*“Committed to excellence in dental care and continuous professional development.”*
+- **Website:** [fatemamehjabin.wordpress.com](https://fatemamehjabin.wordpress.com)
+- **LinkedIn:** [linkedin.com/in/fatemamehjabin](https://www.linkedin.com/in/fatemamehjabin)
+- **Facebook:** [facebook.com/Dr.FatemaMehjabin](https://www.facebook.com/Dr.FatemaMehjabin)
+- **X:** [x.com/fatemamehjabin1](https://x.com/fatemamehjabin1)
+- **Medium:** [fatemamehjabin.medium.com](https://fatemamehjabin.medium.com)
+- **GitHub:** [github.com/fatemamehjabin](https://github.com/fatemamehjabin)
+- **Gravatar:** [gravatar.com/fatemamehjabin](https://gravatar.com/fatemamehjabin)
+
+---
+
+> **Professional Practice Note:** Dr. Fatema Mehjabin is not / will not practice privately while completing her internship and until she receives her **BMDC / BM&DC registration certificate**. Currently, she is only seeking connections, networking, communication, community building, research, and education / learning purposes.
