@@ -50,8 +50,8 @@ Dental surgeon and intern doctor at **Bangladesh Medical College Hospital (BMCH)
 - Oral & Maxillofacial Surgery
 - General Surgery
 - Medicine
-- Casualty
 - Diagnosis
+- Casualty
 
 ---
 
