@@ -39,7 +39,7 @@ Dental surgeon and intern doctor at **Bangladesh Medical College Hospital (BMCH)
 
 | Role | Organization | Duration | Description |
 | :--- | :--- | :--- | :--- |
-| **Intern Doctor** | Bangladesh Medical College Hospital (BMCH) | 1 Dec 2026 – 30 Nov 2027 | 1-year rotating internship; a mandatory, supervised clinical training program. |
+| **Intern Doctor** | Bangladesh Medical College Hospital (BMCH) | 1 Dec 2026 – Present | 1-year rotating internship; a mandatory, supervised clinical training program. |
 
 **Rotating Internship Duties / Clinical Rotations:**
 - Orthodontics
